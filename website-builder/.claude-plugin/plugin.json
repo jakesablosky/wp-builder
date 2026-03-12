@@ -1,0 +1,9 @@
+{
+  "name": "website-builder",
+  "version": "2.0.0",
+  "description": "WordPress page and content building skills with design tokens and quality gates",
+  "skills": [
+    "skills/build-page.md",
+    "skills/build-content.md"
+  ]
+}

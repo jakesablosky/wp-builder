@@ -1,0 +1,30 @@
+{
+  "colors": {
+    "primary": "#2563EB",
+    "primary_dark": "#1D4ED8",
+    "surface": "#F8FAFC",
+    "text": "#1E293B",
+    "text_muted": "#64748B",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "hero_title": { "size": "42px", "weight": 700 },
+    "section_h2": { "size": "28px", "weight": 600 },
+    "subsection_h3": { "size": "20px", "weight": 600 },
+    "body": { "size": "17px", "weight": 400, "line_height": "1.7" },
+    "small": { "size": "14px", "weight": 400, "line_height": "1.5" }
+  },
+  "spacing": {
+    "section_gap": "2rem",
+    "hero_padding": "4rem 2rem",
+    "card_padding": "1.5rem"
+  },
+  "cta": {
+    "url": "https://yoursite.com/contact",
+    "text": "Get Started",
+    "secondary_text": "Learn More"
+  },
+  "site": {
+    "name": "Your Site Name"
+  }
+}

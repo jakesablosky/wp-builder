@@ -1,0 +1,26 @@
+{
+  "name": "wordpress-mcp",
+  "version": "1.2.0",
+  "description": "MCP server for WordPress REST API — manage posts, pages, and media from Claude Code",
+  "type": "module",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx tsx src/index.ts",
+    "test-connection": "npx tsx scripts/test-connection.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "fastmcp": "^3.3.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
